@@ -8,7 +8,14 @@ packages:
   gitUsername: ArtiKhareNew
   gitBranch: main
 - name: AddPublicService
+  version: "7.0"
   gitServerName: src_shared_GitLabCtrl_Arti
   gitUrl: https://gitlab.com/ArtiKhareGitlab
   gitUsername: ArtiKhareGitlab
   gitBranch: master
+- name: SubstractPublicSvcPackage
+  version: "3.0"
+  gitServerName: srcCtrl_AzRepos_Arti
+  gitUrl: https://dev.azure.com/ArtiKhare/SubstractPublicSvcPackage/_git
+  gitUsername: ArtiKhare
+  gitBranch: main
